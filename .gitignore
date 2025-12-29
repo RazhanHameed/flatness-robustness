@@ -204,3 +204,6 @@ results/
 logs/
 runs/
 experiments/
+
+# Paper PDF
+*.pdf
