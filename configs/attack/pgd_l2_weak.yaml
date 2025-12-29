@@ -1,0 +1,6 @@
+name: pgd_l2_weak
+norm: l2
+eps: 0.025
+alpha: 0.001
+steps: 25
+random_start: false

@@ -1,0 +1,6 @@
+name: pgd_linf
+norm: linf
+eps: 0.03137  # 8/255
+alpha: 0.00784  # 2/255
+steps: 10
+random_start: true

@@ -1,0 +1,6 @@
+name: scaling
+description: "Scaling and gradient masking (Figure 13)"
+scaling_factors: [1, 5, 10, 20, 30, 50, 75, 100]
+attack_steps: 10
+eps: 0.03137  # 8/255
+alpha: 0.00784  # 2/255

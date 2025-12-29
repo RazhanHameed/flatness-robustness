@@ -1,0 +1,7 @@
+name: basin_analysis
+description: "Basin width analysis (Figure 2)"
+scaling_factors: [0.25, 0.5, 1.0, 2.5, 5.0, 10.0, 50.0]
+attack_steps: 25
+eps: 0.025
+alpha: 0.001
+max_samples: 1000

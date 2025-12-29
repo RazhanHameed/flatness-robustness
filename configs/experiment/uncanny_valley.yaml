@@ -1,0 +1,6 @@
+name: uncanny_valley
+description: "Uncanny Valley analysis (Figure 3)"
+attack_steps: 10
+eps: 0.03137  # 8/255
+alpha: 0.00784  # 2/255
+max_samples: 1000

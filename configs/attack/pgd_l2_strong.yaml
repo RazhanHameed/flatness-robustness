@@ -1,0 +1,6 @@
+name: pgd_l2_strong
+norm: l2
+eps: 0.5
+alpha: 0.01
+steps: 50
+random_start: true
